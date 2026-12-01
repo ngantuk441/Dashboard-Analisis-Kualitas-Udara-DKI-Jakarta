@@ -143,7 +143,8 @@ def tampil(k):
         a, b = st.columns([1, 1])
         with a:
             st.markdown("**Q-Q plot residual (dari JASP)**")
-            st.image(str(ASSET / "qq_residual_jasp.png"), use_container_width=True)
+            from pathlib import Path
+            st.image(str(Path(__file__).parent / "qq_residual_jasp.png"), use_container_width=True)
             st.caption("Titik di tengah mengikuti garis, tetapi ekor kanan melengkung ke atas: ada hari dengan ISPU jauh lebih tinggi dari perkiraan model, sehingga residual tidak sepenuhnya normal.")
         with b:
             st.markdown("**Simulasi ISPU dari koefisien JASP**")
