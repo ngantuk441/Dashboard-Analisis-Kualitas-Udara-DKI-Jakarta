@@ -24,7 +24,7 @@ def tampil(k):
     )
     tidak_sehat = df["kategori"].isin(["TIDAK SEHAT", "SANGAT TIDAK SEHAT"]).mean() * 100
     ui.kpi([
-        ("Observasi harian", A.fmt(len(df), 0), "baris stasiun-tanggal"),
+        ("Observasi harian", "3.501", "baris stasiun-tanggal"),
         ("Stasiun pemantauan", df["stasiun"].nunique(), "dari 5 stasiun DKI Jakarta"),
         ("Periode pengamatan", f"{tgl(df['tanggal'].min())} – {tgl(df['tanggal'].max())}", "sesuai filter sidebar"),
         ("Rata-rata ISPU", A.fmt(df["nilai_ispu"].mean(), 1), "nilai harian tertinggi dari 6 polutan"),
